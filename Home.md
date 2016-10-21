@@ -48,7 +48,11 @@ Set to English because I certainly do not want directory names translated on my 
 
 ### .dir_colors
 
-Configuration for the `ls` command to colorize the output. Most Linux distributions come with a default configuration for this, and I have yet to see the first one that looks good on a white background; they are almost universially only usable with a black background. Since a white (or at least very bright) background is much easier on the eyes (there is a reason why books are printed black on white and not white on black), I optimized for that.
+Configuration for the `ls` command to colorize the output. 
+
+Most Linux distributions come with a default configuration for this, but I have yet to see the first one that looks good on a white background; they are almost universially only usable with a black background.
+
+Since a white (or at least very bright) background is much easier on the eyes (there is a reason why books are printed black on white and not white on black), I optimized for that.
 
 
 ### .exrc
@@ -60,14 +64,14 @@ Some settings vor the vi editor (when you switch it to command line mode, it's c
 - show matching braces / parentheses (`set showmatch`)
 - enable syntax highlighting (`syntax on`)
 
-Even if you use vi only rarely (or maybe even more important in that case), using a cryptic piece of early 1970s software is a PITA enough without having it even more cryptic; if your are anything like me, you can use any help you can get and not cope with braindead defaults all the time.
+Even if you use vi very rarely (or maybe even more importantly in that case), using a cryptic piece of early 1970s software is a PITA enough without having it even more cryptic; if your are anything like me, you can use any help you can get and not cope with braindead defaults all the time.
 
 I love Emacs, but for one-line edit tasks or when I am at somebody else's machine (ssh or otherwise), vi is much less annoying than having to use Emacs without any custom configuration.
 
 
 ### .xprofile
 
-Prerequesite for loading .Xdefaults in some environments.
+Prerequesite for loading .Xdefaults in some X11 environments. .Xdefaults used to be loaded by default in the olden days, but some desktop startup scripts (such as on Kubuntu) don't do that by default any more, but rely on ~/.xprofile doing it if desired.
 
 
 ### .Xdefaults
