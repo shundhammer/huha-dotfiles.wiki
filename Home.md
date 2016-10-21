@@ -5,6 +5,12 @@ This is a repository with some dot files (files whose name starts with a dot (".
 The license is Freeware under the [WTFPL](https://en.wikipedia.org/wiki/WTFPL).
 Life is too short to care about legalese bullshit for stuff like this.
 
+## How to use this
+
+You can use the files in this repo as inspiration, as templates to copy from, copy them directly to your home directory, or even set up your checkout to check out the files directly to your home directory (see next section).
+
+In every case, you will have to make minor adjustments: Directory paths (starting with your home directory), your name, your e-mail address need to be adjusted in some places. Don't blindly copy everything, have a good look inside and use your judgement.
+
 
 ## Direct use of this repo in the home directory
 
