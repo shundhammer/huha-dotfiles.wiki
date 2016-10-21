@@ -19,9 +19,7 @@ Check out this repo and add edit the `.git/config` file in the checkout to inclu
 
 Make sure to specify your home directory in the `worktree_` line.
 
-**Do not use ~ or $HOME here**; 
-
-git does not support that. 
+**Do not use ~ or $HOME here**; git does not support that. 
 You need to spell out the directory name completely!
 
 This parameter means that it does not keep track of the files in the checkout directory, but in your home directory, so if you change any of the files in this repo in their original location, it will check the real thing at its real location, i.e. really $HOME/.zshrc, not wherever/src/huha-dotfiles/.zshrc.
