@@ -5,7 +5,7 @@ This is a repository with some dot files (files whose name starts with a dot (".
 The license is Freeware [WTFPL](https://en.wikipedia.org/wiki/WTFPL).
 Life is too short to care about legalese bullshit for stuff like this.
 
-## Usage
+## Setup
 
 Check out this repo and add edit the `.git/config` file in the checkout to include those options:
 
@@ -28,6 +28,49 @@ This parameter means that it does not keep track of the files in the checkout di
 The reason is that you don't want to clutter your home directory with the .git directory for this repo, much less any auxiliary files in that directory.
 
 `showUntrackedFiles` tells the `git status` command to not complain about other files and directory in your home directory that are not checked into this repo.
+
+## Usage
+
+With the above setup, you can freely edit the files at their original location and use git commands in the repo checkout directory without either getting in the way of the other.
+
+For example, I just edited my ~/.zsrhrc for demonstration purposes:
+
+    [sh @ balrog] ...~/src/huha-dotfiles 3 % vi ~/.zsrhrc
+    
+    ...editing...
+    
+    [sh @ balrog] ...~/src/huha-dotfiles 4 % git status                        
+    On branch master
+    Changes not staged for commit:
+      (use "git add <file>..." to update what will be committed)
+      (use "git checkout -- <file>..." to discard changes in working directory)
+    
+            modified:   ../../.zshrc
+    
+    no changes added to commit (use "git add" and/or "git commit -a")
+    [sh @ balrog] ...~/src/huha-dotfiles 5 % git diff
+    diff --git a/.zshrc b/.zshrc
+    index de4a82a..644aa39 100644
+    --- a/.zshrc
+    +++ b/.zshrc
+    @@ -47,6 +47,9 @@ export PAGER="less -s "
+     export LESS="-i"
+     export LESSHELP=/usr/local/lib/less.hlp
+     
+    +# Testing the huha-dotfiles repo
+    +alias hello echo "Hello, world!"
+     
+     #
+     # System stuff
+    [sh @ balrog] ...~/src/huha-dotfiles 6 % ll
+    total 12
+    drwxrwxr-x  3 sh sh 4096 Oct 21 13:57 .
+    drwxr-xr-x 10 sh sh 4096 Oct 21 14:29 ..
+    drwxrwxr-x  8 sh sh 4096 Oct 21 14:31 .git
+    [sh @ balrog] ...~/src/huha-dotfiles 7 % 
+
+I could now check in that change with `git checkin -a` without ever copying a file around between the home directory and this `~/src/huha-dotfiles` checkout directory. Neat, huh?
+
 
 ## Tested environments
 
