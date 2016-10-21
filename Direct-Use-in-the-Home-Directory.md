@@ -34,7 +34,7 @@ The reason not to simply use a ~/.git directory is that you don't want to clutte
 
 With the above setup, you can freely edit the files at their original location and use git commands in the repo checkout directory without either getting in the way of the other.
 
-For example, I just edited my ~/.zsrhrc for demonstration purposes:
+For example, I just edited my ~/.zshrc for demonstration purposes:
 
     [sh @ balrog] ...~/src/huha-dotfiles 3 % vi ~/.zsrhrc
     
