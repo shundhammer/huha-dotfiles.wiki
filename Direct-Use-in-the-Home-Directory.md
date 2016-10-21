@@ -17,7 +17,7 @@ Check out this repo and edit the `.git/config` file in the checkout to include t
     [status]
         showUntrackedFiles = no
 
-Make sure to specify your home directory in the `worktree_` line.
+Make sure to specify your home directory in the `worktree` line.
 
 **Do not use ~ or $HOME here**; git does not support that. 
 You need to spell out the directory name completely!
