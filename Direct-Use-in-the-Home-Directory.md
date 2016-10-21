@@ -8,7 +8,7 @@ Also, before you do that, make sure to create your own fork of this repository o
 
 ## Setup
 
-Check out this repo and add edit the `.git/config` file in the checkout to include those options:
+Check out this repo and edit the `.git/config` file in the checkout to include those options:
 
     [core]
         ...
