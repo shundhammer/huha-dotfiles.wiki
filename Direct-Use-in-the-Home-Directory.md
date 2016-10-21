@@ -24,7 +24,7 @@ You need to spell out the directory name completely!
 
 This parameter means that it does not keep track of the files in the checkout directory, but in your home directory, so if you change any of the files in this repo in their original location, it will check the real thing at its real location, i.e. really $HOME/.zshrc, not wherever/src/huha-dotfiles/.zshrc.
 
-The reason is that you don't want to clutter your home directory with the .git directory for this repo, much less any auxiliary files in that directory.
+The reason not to simply use a ~/.git directory is that you don't want to clutter your home directory with the .git directory for this repo, much less any auxiliary files in that directory.
 
 `showUntrackedFiles` tells the `git status` command to not complain about other files and directory in your home directory that are not checked into this repo. Notice that this setting applies only this repo, not everything I do with Git.
 
