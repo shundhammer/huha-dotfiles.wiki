@@ -1,6 +1,6 @@
 # huha-dotfiles
 
-This is a repository with some dot files (files whose name starts with a dot (".") from my home directory that might be useful for other Linux users.
+This is a repository with some dot files (files whose name starts with a dot (".")) from my home directory that might be useful for other Linux users.
 
 The license is Freeware [WTFPL](https://en.wikipedia.org/wiki/WTFPL).
 Life is too short to care about legalese bullshit for stuff like this.
