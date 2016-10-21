@@ -33,7 +33,7 @@ It will very likely also work on openSUSE 11.0 ... 13.2, but I couldn't guarante
 
 ### .config/user-dirs.dirs
 
-This tells your desktop where your special directories for certain things are and to stop creating braindead useless directories like "Documents", "Music", "Pictures" or whatever in your home directory all the time because some morons at XDG decided it might be a good idea to clutter everybody's home directory with nearly a dozen directory that nobody in his right mind would ever create, thus mimicking Microsoft's braindead "MyDocuments", "MyMusic", "MyPictures", "MyWTF" stuff. Seriously, whoever came up with this should be shot.
+This tells your desktop where your special directories for certain things are and to stop creating braindead useless directories like "Documents", "Music", "Pictures" or whatever in your home directory all the time because some morons at XDG decided it might be a good idea to clutter everybody's home directory with nearly a dozen directories that nobody in his right mind would ever create, thus mimicking Microsoft's braindead "MyDocuments", "MyMusic", "MyPictures", "MyWTF" stuff. Seriously, whoever came up with this should be shot.
 
 When I want a subdirectory in my home directory, **I will fucking create one**. This is none of the desktop's business, much less after every login. KDE, Gnome, Xfce, **can you hear me?**
 
