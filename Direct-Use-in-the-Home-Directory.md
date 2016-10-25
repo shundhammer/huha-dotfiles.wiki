@@ -70,3 +70,6 @@ For example, I just edited my ~/.zshrc for demonstration purposes:
 
 I could now check in that change with `git checkin -a` without ever copying a file around between the home directory and this `~/src/huha-dotfiles` checkout directory. Neat, huh?
 
+## Caution
+
+*Do not use `git clean`* (or even worse, `git clean -dfx`): This would remove everything except the files in that repo from your home directory.
