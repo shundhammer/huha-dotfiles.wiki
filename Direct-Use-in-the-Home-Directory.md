@@ -72,4 +72,4 @@ I could now check in that change with `git checkin -a` without ever copying a fi
 
 ## Caution
 
-*Do not use `git clean`* (or even worse, `git clean -dfx`): This would remove everything except the files in that repo from your home directory.
+**Do not use `git clean`** (or even worse, `git clean -dfx`): This would remove everything except the files in that repo from your home directory.
