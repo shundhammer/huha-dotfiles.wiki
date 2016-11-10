@@ -41,7 +41,7 @@ Adding insult to injury, downloaded files by default go to either ~/Desktop (WTF
 
 In my setup, downloads go to ~/tmp (because it's mostly temporary stuff that will get deleted soon), documents go to ~/doc (not ~/Documents - who wants to type a capital "D" in front and the long "uments" behind?), and I have special directories for music, photos and videos in a completely separate directory tree (you will have to adapt those). 
 
-### .config/user-dirs.dirs
+### .config/user-dirs.locale
 
 Set to English because I certainly do not want directory names translated on my desktop ("Mülleimer" for "trash") just because my locale environment is German. Yet another braindead idea where the solution is worse than the original problem (going off on a tangent, I'd like a serious chat with the morons who came up with the idea to translate shell, compiler and git messages to German - WTF?!).
 
