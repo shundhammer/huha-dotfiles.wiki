@@ -110,3 +110,8 @@ Global exclude file. I use this only for excluding editor backup files because e
 Configuration for zsh, the Z-shell. For me this is the most awesome shell ever invented, but as always, YMMV.
 
 Some of the things in this file I keep only around to have an example of what it should look like in case I'll ever need it again, such as that ancient CVSROOT.
+
+
+### .rspec
+
+Configuration for RSpec, the Ruby unit test framework. This contains options like `--color` I want every time I invoke this command.
